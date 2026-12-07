@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Universal Shipment Tracker Linker
 // @namespace    https://github.com/EnduringGuerila/BRP-Userscripts/blob/master/universal-shipment-tracker-linker.user.js
-// @version      1.3
+// @version      1.3.1
 // @description  Scans pages for FedEx, UPS, and USPS tracking numbers and makes them clickable links. Works on Google Sheets!
 // @author       EnduringGuerila
 // @updateURL    https://raw.githubusercontent.com/EnduringGuerila/BRP-Userscripts/master/universal-shipment-tracker-linker.user.js
@@ -141,7 +141,7 @@
                     const link = document.createElement('a');
                     link.href = match.url;
                     link.textContent = match.value;
-                    link.style.cssText = 'color: #3870e8; text-decoration: underline; font-weight: 600; cursor: pointer; border-bottom: 2px dashed #3870e8;';
+                    link.style.cssText = 'color: #14532D; text-decoration: underline; font-weight: 600; cursor: pointer; border-bottom: 2px dashed #14532D;';
                     link.title = `Track via ${match.type}`;
                     link.target = '_blank';
                     fragment.appendChild(link);
