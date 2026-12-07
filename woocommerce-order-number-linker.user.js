@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         WooCommerce Order Number Linker
 // @namespace    https://github.com/EnduringGuerila/BRP-Userscripts/
-// @version      1.4
+// @version      1.4.1
 // @description  Scans pages for WooCommerce order numbers (200000-270000) and makes them clickable links. Prevents matching numbers within longer numeric strings and handles multiple matches per node.
 // @author       EnduringGuerila
 // @updateURL    https://raw.githubusercontent.com/EnduringGuerila/BRP-Userscripts/master/woocommerce-order-number-linker.user.js
@@ -78,7 +78,8 @@
                 const link = document.createElement('a');
                 link.href = `${BASE_URL}${orderNum}${ACTION}`;
                 link.textContent = fullMatch;
-                link.style.cssText = 'color: #1a73e8 !important; text-decoration: underline !important; font-weight: 600 !important; cursor: pointer !important; display: inline !important;';
+                link.style.cssText = 'color: #14532D; text-decoration: underline; font-weight: 600; cursor: pointer; border-bottom: 2px dashed #14532D;';
+                //link.style.cssText = 'color: #1a73e8 !important; text-decoration: underline !important; font-weight: 600 !important; cursor: pointer !important; display: inline !important;';
                 link.target = '_blank';
                 fragment.appendChild(link);
 
